@@ -1,7 +1,7 @@
-#**AI-Agent-kubernetes**#
+# **AI-Agent-kubernetes**
   Kubernetes troubleshooting agent
 
-##Prototype to **PRODUCTION**##
+## Prototype to **PRODUCTION**
 
 1. Agent Evaluation - Provided by GEMINI to be used on PROD
 2. Agent Runtime to be used  -  GEMINI
@@ -9,6 +9,6 @@
 4. Agent Identity + SPIFFE - Identity of the agent. 
 5. Google Cloud  - Observability + Cost (GEMINI - Model Garden)
 
-##Deployment Process##
+## Deployment Process
 
 
