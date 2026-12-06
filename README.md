@@ -17,3 +17,14 @@ graph TD
     Agent -->|Fetch Metrics| GCloud[Google Cloud Model Garden]
 ```
 
+> [!NOTE]
+> Blue box: Good for general architecture notes.
+
+> [!TIP]
+> Green box: Good for deployment optimizations.
+
+> [!WARNING]
+> Yellow box: Perfect for security warnings (like SPIFFE rotation failure).
+
+> [!CAUTION]
+> Red box: Critical production warnings.
