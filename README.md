@@ -11,4 +11,9 @@
 
 ## Deployment Process
 
+```mermaid
+graph TD
+    Agent[Gemini AI Agent] -->|mTLS Via SPIFFE| SPIRE[SPIRE Server]
+    Agent -->|Fetch Metrics| GCloud[Google Cloud Model Garden]
+```
 
